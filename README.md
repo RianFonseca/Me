@@ -1,7 +1,7 @@
 # 💻 Hello World! I'm Rian Fonseca
 
 🚀 **Backend Developer** | ☁️ **AWS Specialist** | 🏗️ **.NET Expert**  
-🏢 Software Engineer @ **Nexus** | 🎓 CS Graduate  
+🏢 Software Engineer @ **GetNet Satander** | 🎓 CS Graduate  
 ✨ Building scalable cloud solutions with Java, .NET & Node.js  
 
 ---
