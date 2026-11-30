@@ -118,19 +118,6 @@ Mais de **4 anos** construindo sistemas que processam transações financeiras r
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RianFonseca&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RianFonseca&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RianFonseca&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🎓 Formação e Idiomas
 
 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas, **Unisinos** (semestre final, 2026)  
