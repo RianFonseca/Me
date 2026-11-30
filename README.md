@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Rian Fonseca" />
+<img src="header.svg" width="100%" alt="Rian Fonseca" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=640&lines=Pix+%7C+Chargeback+%7C+Payment+Gateways;Java+%2B+Spring+Boot+%7C+Node.js+%2B+NestJS;Secure+APIs%3A+OAuth2%2C+JWT%2C+mTLS;Building+payments+that+scale+across+countries" alt="Typing SVG" />
@@ -148,6 +148,6 @@ Mais de **4 anos** construindo sistemas que processam transações financeiras r
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<img src="footer.svg" width="100%" alt="footer" />
 
 </div>
