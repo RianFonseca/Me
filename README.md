@@ -2,6 +2,8 @@
 
 <img src="header.svg" width="100%" alt="Rian Fonseca, desenvolvedor backend" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=A9C6F5&center=true&vCenter=true&width=720&lines=APIs+e+microsservi%C3%A7os+que+aguentam+produ%C3%A7%C3%A3o;Java+%2B+Spring+Boot+%7C+Node.js+%2B+NestJS;Mensageria%2C+webhooks+e+seguran%C3%A7a+de+APIs;Pagamentos%2C+legado+e+sistemas+cr%C3%ADticos" alt="APIs e microsserviços que aguentam produção" />
+
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-101018?style=for-the-badge&logo=cloudflarepages&logoColor=a9c6f5)](https://rianfonseca.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-101018?style=for-the-badge&logo=linkedin&logoColor=a9c6f5)](https://www.linkedin.com/in/rian-fonseca-428297248/)
 [![E-mail](https://img.shields.io/badge/E--mail-101018?style=for-the-badge&logo=gmail&logoColor=f4b8c1)](mailto:rianfonseca55@gmail.com)
@@ -18,7 +20,15 @@ Hoje trabalho na Getnet (Santander), no time Single Entry Point, com sistemas de
 
 Meu foco é backend. Java com Spring Boot e Node.js com NestJS são as stacks que mais uso, geralmente com mensageria, webhooks e integração entre serviços.
 
+<img src="divider.svg" width="100%" alt="" />
+
 ## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,ts,cs,dotnet,rabbitmq,postgres,mongodb,dynamodb,prisma,docker,kubernetes,aws,azure,githubactions,grafana,react,angular&theme=dark&perline=10" alt="Java, Spring, Node.js, NestJS, TypeScript, C#, .NET, RabbitMQ, PostgreSQL, MongoDB, DynamoDB, Prisma, Docker, Kubernetes, AWS, Azure, GitHub Actions, Grafana, React e Angular" />
+
+</div>
 
 | Área | Tecnologias |
 |:--|:--|
@@ -39,6 +49,8 @@ Meu foco é backend. Java com Spring Boot e Node.js com NestJS são as stacks qu
 - Observabilidade e acompanhamento de sistemas em produção
 
 Na Getnet, atuei em projetos como QR Code Brasil, QR Code Chile, QR Code Argentina, método de pagamento voucher, split de pagamentos Brasil, split global, webhooks, refatoração de sistemas legados complexos e Pix proprietário.
+
+<img src="divider.svg" width="100%" alt="" />
 
 ## Trajetória
 
