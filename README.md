@@ -114,7 +114,7 @@ Mais de **4 anos** construindo sistemas que processam transações financeiras r
 | 2024 - 2025 | Nexus (PJ) | Backend do COC School, gateway Bestfy, Smart Frotas, mentoria de juniores |
 | 2024 | Fabesul | APIs REST, ERP completo, cotação automática (**-50% de tempo**) |
 | 2023 - 2024 | Lefisc | Motor de cálculo da reforma tributária (**+40% de precisão**) |
-| 2022 - 2023 | Voritigo | APIs .NET, sistemas bancários e modernização de legado |
+| 2022 - 2023 | Vortigo | APIs .NET, sistemas bancários e modernização de legado |
 
 ---
 
@@ -129,7 +129,7 @@ Mais de **4 anos** construindo sistemas que processam transações financeiras r
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rian-fonseca)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rian-fonseca-428297248/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://rianfonseca.pages.dev)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rianfonseca55@gmail.com)
 
