@@ -1,140 +1,61 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Rian Fonseca" />
+<img src="header.svg" width="100%" alt="Rian Fonseca, desenvolvedor backend" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=640&lines=Pix+%7C+Chargeback+%7C+Payment+Gateways;Java+%2B+Spring+Boot+%7C+Node.js+%2B+NestJS;Secure+APIs%3A+OAuth2%2C+JWT%2C+mTLS;Building+payments+that+scale+across+countries" alt="Typing SVG" />
-</a>
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-101018?style=for-the-badge&logo=cloudflarepages&logoColor=a9c6f5)](https://rianfonseca.pages.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101018?style=for-the-badge&logo=linkedin&logoColor=a9c6f5)](https://www.linkedin.com/in/rian-fonseca-428297248/)
+[![E-mail](https://img.shields.io/badge/E--mail-101018?style=for-the-badge&logo=gmail&logoColor=f4b8c1)](mailto:rianfonseca55@gmail.com)
 
-<br/>
-
-![Getnet](https://img.shields.io/badge/Getnet-Santander-EC0000?style=for-the-badge)
-![Location](https://img.shields.io/badge/Porto_Alegre-BR-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Unisinos](https://img.shields.io/badge/ADS-Unisinos-0A3D62?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=RianFonseca&style=for-the-badge&color=00D4FF&label=VIEWS)
+Porto Alegre, Brasil · Inglês avançado (B2) · Espanhol intermediário
 
 </div>
 
----
+## Sobre
 
-## 👋 Sobre mim
+Sou desenvolvedor backend com mais de 4 anos de experiência construindo APIs, microsserviços e integrações que precisam aguentar produção de verdade.
 
-```java
-public class Rian {
-    String role     = "Backend Developer (Pleno)";
-    String company  = "Getnet (Santander), time Single Entry Point (SEP)";
-    String domain   = "Pagamentos: Pix, crédito, débito, boleto, voucher, chargeback";
-    String focus    = "Microsserviços, mensageria e segurança de APIs";
-    String next     = "Senior Backend Engineer";
-}
-```
+Hoje trabalho na Getnet (Santander), no time Single Entry Point, com sistemas de pagamentos para vários países. Antes disso passei por fintech, educação, ERP, área fiscal e sistemas bancários. Essa mistura me deu uma base boa para lidar com regra de negócio complicada, legado e sistema crítico sem perder o cuidado com segurança e observabilidade.
 
-Mais de **4 anos** construindo sistemas que processam transações financeiras reais. Hoje trabalho em um fluxo de microsserviços de **pagamentos globais**, com vários países e moedas atrás de uma única integração.
+Meu foco é backend. Java com Spring Boot e Node.js com NestJS são as stacks que mais uso, geralmente com mensageria, webhooks e integração entre serviços.
 
----
+## Stack
 
-## 🛠️ Tech Stack
+| Área | Tecnologias |
+|:--|:--|
+| Backend | Java, Spring Boot, Spring Security, Node.js, NestJS, TypeScript, C#, ASP.NET |
+| Mensageria e integração | RabbitMQ, Azure Service Bus, webhooks, APIs REST |
+| Bancos de dados | PostgreSQL, SQL Server, Oracle, MongoDB, DynamoDB, Prisma |
+| Cloud e operação | Docker, Kubernetes, Rancher, Azure, AWS, CI/CD, Grafana, Datadog |
+| Segurança | OAuth2, JWT, mTLS, SAST, DAST, OWASP |
+| Frontend de apoio | React, Angular |
 
-<div align="center">
+## O que eu construo
 
-**Backend**
+- APIs e microsserviços em Java e Node.js
+- Integrações assíncronas com filas, eventos e webhooks
+- Meios de pagamento e rotinas financeiras
+- Refatoração de sistemas legados complexos
+- Correção de achados de segurança em APIs
+- Observabilidade e acompanhamento de sistemas em produção
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,ts,cs,dotnet&theme=dark" />
+Na Getnet, atuei em projetos como QR Code Brasil, QR Code Chile, QR Code Argentina, método de pagamento voucher, split de pagamentos Brasil, split global, webhooks, refatoração de sistemas legados complexos e Pix proprietário.
 
-**Mensageria e Bancos de Dados**
+## Trajetória
 
-<img src="https://skillicons.dev/icons?i=rabbitmq,azure,postgres,mongodb,dynamodb,prisma&theme=dark" />
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**Cloud, DevOps e Observabilidade**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,githubactions,grafana,datadog&theme=dark" />
-
-![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-
-**Frontend (apoio)**
-
-<img src="https://skillicons.dev/icons?i=react,angular&theme=dark" />
-
-</div>
-
----
-
-## 💳 O que eu construo
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 Pagamentos
-- Pix (incluindo cross-border), crédito, débito, voucher e QR Code
-- Rotinas de **chargeback e estorno**, com **~35% menos trabalho manual**
-- Microsserviços financeiros críticos em Java e Node.js
-
-</td>
-<td width="50%" valign="top">
-
-### 📨 Mensageria e Webhooks
-- Pipelines com **RabbitMQ** e **Azure Service Bus**
-- Entrega assíncrona com **idempotência**
-- Arquitetura orientada a eventos
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔐 Segurança de APIs
-- Validação e correção de achados **SAST/DAST**
-- OAuth2, JWT, mTLS e OWASP
-- Refatoração de legado para reduzir superfície de ataque
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Operação
-- Deploys com processo formal de **GMUD**
-- Acompanhamento em **Grafana** (homologação) e **Datadog** (produção)
-- Docker, Kubernetes, Rancher e CI/CD
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Trajetória
-
-| Período | Onde | O que fiz |
+| Período | Empresa | Trabalho |
 |:--|:--|:--|
-| **2025 - hoje** | **Getnet (Santander)** | Pagamentos globais no SEP, novos meios de pagamento, webhooks, chargeback |
-| 2024 - 2025 | Nexus (PJ) | Backend do COC School, gateway Bestfy, Smart Frotas, mentoria de juniores |
-| 2024 | Fabesul | APIs REST, ERP completo, cotação automática (**-50% de tempo**) |
-| 2023 - 2024 | Lefisc | Motor de cálculo da reforma tributária (**+40% de precisão**) |
-| 2022 - 2023 | Vortigo | APIs .NET, sistemas bancários e modernização de legado |
+| ago/2025 até hoje | **Getnet (Santander)** | Microsserviços de pagamentos globais no Single Entry Point |
+| dez/2024 a ago/2025 | **Nexus** | Backend do Portal COC School, gateway Bestfy e Smart Frotas |
+| jul/2024 a jan/2025 | **Fabesul** | APIs, ERP e automação de processos internos |
+| jul/2023 a jul/2024 | **Lefisc** | Sistemas fiscais e motor de cálculo da reforma tributária |
+| jun/2022 a jun/2023 | **Vortigo** | APIs .NET, sistemas bancários e modernização de legado |
 
----
+## Formação
 
-## 🎓 Formação e Idiomas
+Tecnólogo em Análise e Desenvolvimento de Sistemas pela Unisinos, no semestre final em 2026.
 
-🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas, **Unisinos** (semestre final, 2026)  
-🇧🇷 Português nativo | 🇺🇸 Inglês avançado (B2) | 🇪🇸 Espanhol intermediário
+## Contato
 
----
+O melhor caminho é pelo [LinkedIn](https://www.linkedin.com/in/rian-fonseca-428297248/) ou pelo e-mail [rianfonseca55@gmail.com](mailto:rianfonseca55@gmail.com). Meu portfólio está em [rianfonseca.pages.dev](https://rianfonseca.pages.dev).
 
-## 📫 Vamos conversar?
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rian-fonseca-428297248/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://rianfonseca.pages.dev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rianfonseca55@gmail.com)
-
-<br/>
-
-<img src="footer.svg" width="100%" alt="footer" />
-
-</div>
+<img src="footer.svg" width="100%" alt="" />
